@@ -2,6 +2,10 @@
 
 ## PetEasy es un Proyecto Pedagógico Integrador de la Institución Educativa Concejo de Medellín.
 
+***
+**Nombre del proyecto:** PetEasy
+***
+
 **Declaración de la situación Problema:**
 > A la hora de tener que dejar nuestro hogar y a nuestra mascota en él, se presentan unas
 situaciones entre los cuales se encuentran:
