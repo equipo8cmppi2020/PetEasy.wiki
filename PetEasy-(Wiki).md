@@ -26,3 +26,6 @@ cuidado que le toca y debe realizar a su mascota.
 ## Cuadro de Visión:
 ![](https://i.imgur.com/n34n4nB.png)
 ***
+## **Diagrama de Espina de Pescado**
+![](https://i.imgur.com/LRPCoJV.png)
+***
