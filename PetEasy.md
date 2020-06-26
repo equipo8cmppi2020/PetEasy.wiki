@@ -21,3 +21,9 @@ ausentarnos.
 > Realizar una aplicación para dispositivos móviles la cual permita organizar diversa
 información para ofrecerle al usuario un recordatorio personalizado que le indique el
 cuidado que le toca y debe realizar a su mascota.
+* [Cuadro de Visión](https://github.com/equipo8cmppi2020/PetEasy/wiki/VISI%C3%93N)
+***
+## **LINKS:**
+* [Diagrama de Espina de Pescado](https://github.com/equipo8cmppi2020/PetEasy/wiki/Diagrama-de-Espina-de-Pescado)
+* [Identificación de interesados](https://github.com/equipo8cmppi2020/PetEasy/wiki/Identificaci%C3%B3n-de-Interesados)
+* [Validaciones de Usuarios](https://github.com/equipo8cmppi2020/PetEasy/wiki/VALIDACIONES)
