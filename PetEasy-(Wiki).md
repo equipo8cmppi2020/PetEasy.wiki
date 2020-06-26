@@ -38,3 +38,6 @@ cuidado que le toca y debe realizar a su mascota.
 ***
 ![](https://i.imgur.com/AVKYSVq.png)
 ***
+## **Validaciones**
+![](https://i.imgur.com/oyCbUvD.png)
+***
