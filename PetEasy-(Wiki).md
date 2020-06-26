@@ -29,3 +29,12 @@ cuidado que le toca y debe realizar a su mascota.
 ## **Diagrama de Espina de Pescado**
 ![](https://i.imgur.com/LRPCoJV.png)
 ***
+## **Identificación y descripción de interesados**
+![](https://i.imgur.com/ZxAVdee.png)
+***
+![](https://i.imgur.com/iTrYLsc.png)
+***
+![](https://i.imgur.com/5soN4ug.png)
+***
+![](https://i.imgur.com/AVKYSVq.png)
+***
