@@ -3,10 +3,11 @@
 ## PetEasy es un Proyecto Pedagógico Integrador de la Institución Educativa Concejo de Medellín.
 
 ***
-**Nombre del proyecto:** PetEasy
+## **Nombre del proyecto:** 
+* PetEasy
 ***
 
-**Declaración de la situación Problema:**
+## **Declaración de la situación Problema:**
 > A la hora de tener que dejar nuestro hogar y a nuestra mascota en él, se presentan unas
 situaciones entre los cuales se encuentran:
 *  ¿A quién dejar a cargo de su cuidado?
@@ -17,11 +18,11 @@ mascotas poseen una necesidad y es la de un dispositivo el cual se pueda manejar
 distancia, posea la capacidad suficiente de alimento para nuestra mascota a la hora de
 ausentarnos.
 ***
-**Visión:**
+## **Visión:**
 > Realizar una aplicación para dispositivos móviles la cual permita organizar diversa
 información para ofrecerle al usuario un recordatorio personalizado que le indique el
-cuidado que le toca y debe realizar a su mascota.
+cuidado que le toca y debe realizar a su mascota. 
 ***
-
+## Cuadro de Visión:
 ![](https://i.imgur.com/n34n4nB.png)
 ***
