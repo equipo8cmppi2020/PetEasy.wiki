@@ -19,9 +19,10 @@ distancia, posea la capacidad suficiente de alimento para nuestra mascota a la h
 ausentarnos.
 ***
 ## **Visión:**
-> Realizar una aplicación para dispositivos móviles la cual permita organizar diversa
-información para ofrecerle al usuario un recordatorio personalizado que le indique el
-cuidado que le toca y debe realizar a su mascota. 
+> Es una aplicación para los usuarios que presentan una dificultad a la hora de recordar el 
+cuidado de sus mascotas, se llama PetEasy y es un aplicativo móvil que realiza alarmas personalizadas
+para mantenerte alerta sobre el cuidado de tu mascota. A diferencia de Pet's Diary, PetEasy generara las
+alertas de acuerdo a los datos proporcionados.
 ***
 ## Cuadro de Visión:
 ![](https://i.imgur.com/n34n4nB.png)
