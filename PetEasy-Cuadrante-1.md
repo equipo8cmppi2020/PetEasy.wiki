@@ -9,14 +9,13 @@
 
 ## **Declaración de la situación Problema:**
 > A la hora de tener que dejar nuestro hogar y a nuestra mascota en él, se presentan unas
-situaciones entre los cuales se encuentran:
+preguntas inquietantes entre los cuales se encuentran:
 *  ¿A quién dejar a cargo de su cuidado?
-*  ¿Cómo le dejaré comida si se agota?
+*  ¿Esta persona recordará que debe hacer?
 
 > Todas estas situaciones se generan por el hecho de la ausencia, los dueños de las
-mascotas poseen una necesidad y es la de un dispositivo el cual se pueda manejar a
-distancia, posea la capacidad suficiente de alimento para nuestra mascota a la hora de
-ausentarnos.
+mascotas poseen una necesidad y es la de un aplicativo el cual recuerde al usuario cuando debe realizar
+los cuidados de su mascota.
 ***
 ## **Visión:**
 > Es una aplicación para los usuarios que presentan una dificultad a la hora de recordar el 
