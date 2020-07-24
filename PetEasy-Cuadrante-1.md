@@ -39,5 +39,5 @@ alertas de acuerdo a los datos proporcionados.
 ![](https://i.imgur.com/AVKYSVq.png)
 ***
 ## **Validaciones**
-![](https://i.imgur.com/oyCbUvD.png)
+![](https://i.imgur.com/DgVOaQH.png)
 ***
