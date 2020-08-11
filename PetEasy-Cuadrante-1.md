@@ -24,7 +24,7 @@ para mantenerte alerta sobre el cuidado de tu mascota. A diferencia de Pet's Dia
 alertas de acuerdo a los datos proporcionados.
 ***
 ## Cuadro de Visión:
-![](https://i.imgur.com/L6VUPMr.png)
+![](https://i.imgur.com/n8XWJXc.png)
 ***
 ## **Diagrama de Espina de Pescado**
 ![](https://i.imgur.com/LRPCoJV.png)
