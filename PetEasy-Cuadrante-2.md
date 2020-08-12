@@ -1,7 +1,7 @@
 # BIENVENIDOS AL CUADRANTE NÚMERO DOS DE PetEasy (Diseñar)
 ***
 ## **Realizar historias de usuario y criterios de aceptación**
-![](https://i.imgur.com/RE6Yjny.png)
+![](https://i.imgur.com/VIwfZZz.png)
 ***
 
 ## **Hacer mapa de historias de usuarios**
