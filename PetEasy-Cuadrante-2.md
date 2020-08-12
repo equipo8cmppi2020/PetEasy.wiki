@@ -28,3 +28,5 @@
 ***
 
 ## Realizar Validaciones con 5 Usuarios
+![](https://i.imgur.com/oSFf2rZ.png)
+![](https://i.imgur.com/RHu7J7C.png)
