@@ -13,9 +13,7 @@ preguntas inquietantes entre los cuales se encuentran:
 *  ¿A quién dejar a cargo de su cuidado?
 *  ¿Esta persona recordará que debe hacer?
 
-> Todas estas situaciones se generan por el hecho de la ausencia, los dueños de las
-mascotas poseen una necesidad y es la de un aplicativo el cual recuerde al usuario cuando debe realizar
-los cuidados de su mascota.
+> Todas estas situaciones se generan por la ausencia, a consecuencia de esto, un alto porcentaje de mascotas posee descuidos con sus cuidados.
 ***
 ## **Visión:**
 > Es una aplicación para los usuarios que presentan una dificultad a la hora de recordar el 
