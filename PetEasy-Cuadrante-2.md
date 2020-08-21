@@ -30,3 +30,11 @@
 ## Realizar Validaciones con 5 Usuarios
 ![](https://i.imgur.com/oSFf2rZ.png)
 ![](https://i.imgur.com/RHu7J7C.png)
+***
+
+## Hacer cuadro de objetos aplicando metodología OOUX
+![](https://i.imgur.com/K79ACGv.png)
+***
+
+## Hacer flujo de tareas por funcionalidades
+![](https://i.imgur.com/fB6d4CX.png)
