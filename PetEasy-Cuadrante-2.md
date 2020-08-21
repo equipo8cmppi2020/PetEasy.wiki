@@ -37,4 +37,4 @@
 ***
 
 ## Hacer flujo de tareas por funcionalidades
-![](https://i.imgur.com/fB6d4CX.png)
+![](https://i.imgur.com/1SsL0CL.png)
