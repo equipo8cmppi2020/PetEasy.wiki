@@ -18,8 +18,7 @@ preguntas inquietantes entre los cuales se encuentran:
 ## **Visión:**
 > Es una aplicación para los usuarios que presentan una dificultad a la hora de recordar el 
 cuidado de sus mascotas, se llama PetEasy y es un aplicativo móvil que realiza alarmas personalizadas
-para mantenerte alerta sobre el cuidado de tu mascota. A diferencia de Pet's Diary, PetEasy generara las
-alertas de acuerdo a los datos proporcionados.
+para mantenerte alerta sobre el cuidado de tu mascota.
 ***
 ## Cuadro de Visión:
 ![](https://i.imgur.com/n8XWJXc.png)
