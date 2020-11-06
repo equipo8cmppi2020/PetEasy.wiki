@@ -8,3 +8,5 @@
 ![](https://i.imgur.com/aKLACrI.png)
 ![](https://i.imgur.com/rU9iufR.png)
 ***
+## **Diseño del modelo lógico de datos**
+![](https://i.imgur.com/pcCPP0Q.png)
