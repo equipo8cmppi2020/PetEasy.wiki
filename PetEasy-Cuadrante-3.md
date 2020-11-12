@@ -10,3 +10,7 @@
 ***
 ## **Diseño del modelo lógico de datos**
 ![](https://i.imgur.com/pcCPP0Q.png)
+
+## **Construcción de la BD haciendo uso de MySQL**
+![](https://i.imgur.com/gICoGvw.png)
+![](https://i.imgur.com/vHM5kR9.png)
