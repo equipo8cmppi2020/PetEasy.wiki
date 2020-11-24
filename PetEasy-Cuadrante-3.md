@@ -12,4 +12,4 @@
 ![](https://i.imgur.com/pcCPP0Q.png)
 
 ## **Construcción de la BD haciendo uso de MySQL**
-![](https://i.imgur.com/IVJivmT.png)
+![](https://i.imgur.com/dHEBJ7m.png)
